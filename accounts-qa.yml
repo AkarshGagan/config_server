@@ -1,0 +1,11 @@
+build:
+  version: 2.0
+
+accounts:
+  message: "My application qa profile from comfig folder in c"
+  contactDetails:
+    name: "QAAkarsh"
+    email: "qaakarsh@gmail.com"
+  contactSupport:
+    -(555) 555-1231
+    -(555) 555-1232

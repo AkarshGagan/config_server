@@ -1,0 +1,11 @@
+build:
+  version: 3.0
+
+loans:
+  message: "My application qa from comfig folder in c"
+  contactDetails:
+    name: "Akarshpord"
+    email: "akarsh@gmail.com"
+  contactSupport:
+    -(555) 555-1234
+    -(555) 555-1232

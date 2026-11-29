@@ -1,0 +1,11 @@
+build:
+  version: 1.0
+
+cards:
+  message: "My cards application default profile from comfig folder in c"
+  contactDetails:
+    name: "Akarsh Cards"
+    email: "cardakarsh@gmail.com"
+  contactSupport:
+    -(555) 555-1234
+    -(555) 555-1232
