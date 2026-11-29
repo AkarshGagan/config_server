@@ -2,10 +2,9 @@ build:
   version: 1.0
 
 cards:
-  message: "My cards application Qa profile from comfig folder in c"
+  message: "My cards application Qa profile from comfig folder in git"
   contactDetails:
     name: "Akarsh Qa"
     email: "Qaakarsh@gmail.com"
-  contactSupport:
-    -(555) 555-1234
+  contactSupport: -(555) 555-1234
     -(555) 555-1232

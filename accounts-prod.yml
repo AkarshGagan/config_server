@@ -2,7 +2,7 @@ build:
   version: 3.0
 
 accounts:
-  message: "My application prod from comfig folder in c"
+  message: "My application prod from comfig folder in git"
   contactDetails:
     name: "Akarshpord"
     email: "akarsh@gmail.com"

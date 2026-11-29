@@ -2,10 +2,9 @@ build:
   version: 1.0
 
 accounts:
-  message: "My application default profile from comfig folder in c"
+  message: "My application default profile from config folder in git"
   contactDetails:
     name: "Akarsh"
     email: "akarsh@gmail.com"
-  contactSupport:
-    -(555) 555-1234
+  contactSupport: -(555) 555-1234
     -(555) 555-1232
