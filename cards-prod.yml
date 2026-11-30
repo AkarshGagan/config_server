@@ -2,7 +2,7 @@ build:
   version: 1.0
 
 cards:
-  message: "My cards application prod profile from comfig folder in git"
+  message: "My cards application prod profile from comfig folder in git bus refresh"
   contactDetails:
     name: "Akarsh Prod"
     email: "Prodakarsh@gmail.com"
